@@ -3,23 +3,24 @@ permalink: index.html
 site: sandpaper::sandpaper_site
 ---
 
+This is a continuation of our “Introduction to Python” course, based on the second half
+of the content offered by the [Software Carpentries][1], and covers topics such as
+Repeating Actions with Loops, Creating Functions, Defensive Programming and Debugging.
+The aim is to introduce the students to a number of advanced features and concepts to
+improve their programming technique. The course is composed of a series of code
+demonstrations and examples where students will have a chance to practice and ask
+questions to the instructors.
+
+
 The best way to learn how to program is to do something useful,
 so this introduction to Python is built around a common scientific task:
 **data analysis**.
 
-### Scenario: A Miracle Arthritis Inflammation Cure
+### Arthritis Inflammation
+We are studying **inflammation in patients** who have been given a new treatment for arthritis.
 
-Our imaginary colleague "Dr. Maverick" has invented a new miracle drug that promises to
-cure arthritis inflammation flare-ups after only 3 weeks since initially taking the
-medication! Naturally, we wish to see the clinical trial data, and after months of asking
-for the data they have finally provided us with a CSV spreadsheet containing the clinical
-trial data.
-
-The CSV file contains the number of inflammation flare-ups per day for the 60 patients
-in the initial clinical trial, with the trial lasting 40 days. Each row corresponds to a
-patient, and each column corresponds to a day in the trial. Once a patient has their first
-inflammation flare-up they take the medication and wait a few weeks for it to take effect
-and reduce flare-ups.
+There are 60 patients, who had their inflammation levels recorded for 40 days.
+We want to analyze these recordings to study the effect of the new arthritis treatment.
 
 To see how effective the treatment is we would like to:
 
@@ -73,6 +74,6 @@ recommend if possible.
 To get started, follow the directions on the [Setup](learners/setup.md) page to download data
 and install a Python interpreter.
 
-
+[1]: https://swcarpentry.github.io/python-novice-inflammation/
 
 
